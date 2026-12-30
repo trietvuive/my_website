@@ -16,6 +16,7 @@ This is a collection of various high level beliefs I have that's relevant to AI.
 - LLM's output should not be fed raw to another human being. LLM has a tendency to fixate on details, function names, code lines,... that makes its raw output often toxic to read.
   - imo the reason for this is that LLM was never trained to prioritize effort required for human to understand. Great writing should strive to write less and be easy to comprehend.
   - You can mitigate this in various ways, but it's not 100% reliable.
+  - Strongly prioritize your readers' understandability and time. A long post saying nothing or obfuscating things that can be put in much simpler terms or concepts is a huge disrespect to the readers.
 - You should not outsource your thinking and judgement to LLMs.
 - You should not outsource understanding to LLMs.
 
