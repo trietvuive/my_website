@@ -25,6 +25,10 @@ This is a collection of various high level beliefs I have that's relevant to AI.
 - AI tremendously boosts the capability of small actors
   - LLMs boost the capability of small bad actors (hackers, scammers, fraudsters)
   - AI boosts the capability of indie creators (Roblox devs, filmmakers, videomakers,...)
+- AGI will likely come in our lifetime
+  - However AGI will not come fully developed and it'll always be a work in progress
+  - Just like prior technology, AGI's adoption and impact heavily depend on the society and culture underneath. AGI will bring more to the pie, but it's up to each society on how to divide that pie, whether to retrain its workers,...
+  - AGI's effectiveness in advancing a society will also heavily depend on that society's investment in public infrastructure, education, science,... just like how AI is currently most effective in companies with strong internal infra.
 
 ## Preparation
 
